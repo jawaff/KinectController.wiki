@@ -1,3 +1,6 @@
+The completed and unfinished tasks for this project will now be organized through Trello.
+https://trello.com/b/Yl1hPkId/kinectcontroller
+
 * libfreenect and OpenNI need to be integrated into the project. libfreenect will act as the communication between the Kinect and our software. OpenNI will be used to make libfreenect easier to use and with more features. OpenNI essentially handles keeping track of skeleton ids and a bunch of other things. We at the least need to keep persistent skeleton ids.
 
 * The ConfigParser needs to strictly just grab different sections of the config file. Then those sections should be handed off to other classes to be processed depending on what is in those sections. But there needs to be some separation between the gesture rules and the triggers. The gesture rules should be determined the same for the most part. It's hard to say what needs to happen though. The triggers will affect the Esper patterns for the gesture rules in only some cases. Those cases are when variable data needs to be passed to the UpdateListeners that Esper triggers. In other cases we can have constant data that is stored in the Trigger and Triggers classes. Maybe some other data management tool needs to be figured out?
