@@ -1,4 +1,4 @@
-We're using Huboard for tracking the progress of the project now.
+We're using Huboard for tracking the progress of the project now. Huboard modifies the Github Issues system and just has a different user interface for it. So it's possible to see all of the tracking from Github's Issues system as well.
 https://huboard.com/JakeWaffle/KinectController
 
 * The ConfigParser needs to strictly just grab different sections of the config file. Then those sections should be handed off to other classes to be processed depending on what is in those sections. But there needs to be some separation between the gesture rules and the triggers. The gesture rules should be determined the same for the most part. It's hard to say what needs to happen though. The triggers will affect the Esper patterns for the gesture rules in only some cases. Those cases are when variable data needs to be passed to the UpdateListeners that Esper triggers. In other cases we can have constant data that is stored in the Trigger and Triggers classes. Maybe some other data management tool needs to be figured out?
