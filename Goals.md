@@ -1,5 +1,5 @@
-The completed and unfinished tasks for this project will now be organized through Trello.
-https://trello.com/b/Yl1hPkId/kinectcontroller
+We're using Huboard for tracking the progress of the project now.
+https://huboard.com/JakeWaffle/KinectController
 
 * libfreenect and OpenNI need to be integrated into the project. libfreenect will act as the communication between the Kinect and our software. OpenNI will be used to make libfreenect easier to use and with more features. OpenNI essentially handles keeping track of skeleton ids and a bunch of other things. We at the least need to keep persistent skeleton ids.
 
