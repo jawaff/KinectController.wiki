@@ -1,6 +1,6 @@
 # Issue Tracker Related
 
-There's a bunch of links references in a lot of the issues in the issue tracker. Find the feature in the issue tracker that you're interested in and there will probably be some links listed.
+It's possible that there are some links in the various issues within the issue tracker. A lot of notes for various parts of the project are listed there, but they might be troublesome to sift through.
 
 # OpenNI/Nite Related
 
