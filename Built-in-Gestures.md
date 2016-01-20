@@ -8,14 +8,14 @@ This gesture activates when the chosen arm is extended straight out in front of 
 
 Below is an example of the syntax for the .gdef config file. Put it underneath any of your states.
 
-`
+```
 premade_gesture mouse
     armId is left
-`
+```
 
 or
 
-`
+```
 premade_gesture mouse
     armId is right
-`
+```
