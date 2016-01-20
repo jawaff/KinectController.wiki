@@ -9,11 +9,13 @@ This gesture activates when the chosen arm is extended straight out in front of 
 Below is an example of the syntax for the .gdef config file. Put it underneath any of your states.
 
 `
-gesture mouse using left_arm
+premade_gesture mouse
+    armId is left
 `
 
 or
 
 `
-gesture mouse using right_arm
+premade_gesture mouse
+    armId is right
 `
